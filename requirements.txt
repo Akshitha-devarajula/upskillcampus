@@ -1,0 +1,17 @@
+# ==========================================
+# Food Delivery System
+# ==========================================
+# Developed using Python 3
+
+# Python Version
+Python>=3.10
+
+# ==========================================
+# External Dependencies
+# ==========================================
+# This project uses only Python's built-in modules:
+# - json
+# - os
+# - datetime
+
+# No external packages are required.
